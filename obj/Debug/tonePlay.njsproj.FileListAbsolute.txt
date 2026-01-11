@@ -1,0 +1,3 @@
+C:\Users\wills\Desktop\Shortcuts\Files\Github\tonePlay\tonePlay\obj\Debug\tonePlay.njsproj.AssemblyReference.cache
+C:\Users\wills\Desktop\Shortcuts\Files\Github\tonePlay\tonePlay\obj\Debug\tonePlay.njsproj.CoreCompileInputs.cache
+C:\Users\wills\Desktop\Shortcuts\Files\Github\tonePlay\tonePlay\bin\Microsoft.NodejsTools.WebRole.dll
